@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NM Arenda Avto</title>
+    <style>
+        body {
+            margin: 0;
+            background: black;
+            font-family: Arial, sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        header {
+            background: #111;
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            color: gold;
+            letter-spacing: 2px;
+        }
+
+        .cars {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .car {
+            background: #1a1a1a;
+            border: 2px solid gold;
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        img {
+            width: 90%;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: gold;
+            color: black;
+            padding: 12px 20px;
+            margin-top: 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        footer {
+            margin-top: 30px;
+            padding: 15px;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    NM ARENDA AVTO 🚗💨
+</header>
+
+<section class="cars">
+    <div class="car">
+        <h2>Lexus 570</h2>
+        <img src="data:image/jpeg;base64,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">
+        <a class="btn" href="https://wa.me/77765203133?text=Mercedes%20аренда%20туралы%20ақпарат%20беріңізші">Тапсырыс беру</a>
+    </div>
+
+
+    <div class="car">
+        <h2>Mercedes-Benz W223</h2>
+        <img src="https://i.ibb.co/6DPSSpH/mercedes.jpg">
+        <a class="btn" href="https://wa.me/77765203133?text=Mercedes%20аренда%20туралы%20ақпарат%20беріңізші">Тапсырыс беру</a>
+    </div>
+
+    <div class="car">
+        <h2>Land Cruiser Prado 150</h2>
+        <img src="https://i.ibb.co/wMhcbHR/prado.jpg">
+        <a class="btn" href="https://wa.me/77765203133?text=Prado%20аренда%20туралы%20ақпарат%20беріңізші">Тапсырыс беру</a>
+    </div>
+
+    <div class="car">
+        <h2>Toyota Camry 75</h2>
+        <img src="https://i.ibb.co/zGJqj34/camry.jpg">
+        <a class="btn" href="https://wa.me/77765203133?text=Camry%20аренда%20туралы%20ақпарат%20беріңізші">Тапсырыс беру</a>
+    </div>
+
+</section>
+
+<footer>
+    © 2025 NM Arenda Avto — VIP қызмет 💎
+</footer>
+
+</body>
+</html>
